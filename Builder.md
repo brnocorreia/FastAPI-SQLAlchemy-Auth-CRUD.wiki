@@ -4,4 +4,41 @@ Classe abstrata para implementação dos builders específicos dos sistemas a se
 
 **Usos: Builders e Director**
 
-![image](https://github.com/brnocorreia/FastAPI-SQLAlchemy-Auth-CRUD/assets/74073643/7e966a7b-2936-4d14-b867-5914a438d750)
+```
+from abc import ABC, abstractmethod
+
+class BuilderMessage(ABC):
+  
+  @abstractmethod
+  def reset(self) -> None:
+    pass
+  
+  @abstractmethod
+  def setCompany(self, company):
+    self.builder.message['company'] = company
+    return {'code': 200, 'data': 'success'}
+
+  @abstractmethod
+  def setApi(self, api):
+    self.builder.message['api'] = api
+    return {'code': 200, 'data': 'success'}
+
+  
+  @abstractmethod
+  def setEndpoint(self, endpoint):
+    self.builder.message['endpoint'] = endpoint
+    return {'code': 200, 'data': 'success'}
+  
+  @abstractmethod
+  def setQueryParams(self, filters: dict):
+    pass
+  
+  @abstractmethod
+  def setType(self, type):
+    self.builder.message['type'] = type
+    return {'code': 200, 'data': 'success'}
+  
+  @abstractmethod
+  def getMessage(self):
+    pass
+```
