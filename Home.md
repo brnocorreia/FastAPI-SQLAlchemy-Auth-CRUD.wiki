@@ -1,6 +1,6 @@
 # REQUISITOR-NXC
 
-Aplicação responsável por montar as bases das requisições e gerenciar como serão realizadas as coletas feitas pela aplicação de coleta (coletor-nxc). Construída utilizando Python com design pattern [builder](/647db3695bbf43e1a066f8af73141dc7?pvs=25), 
+Aplicação responsável por montar as bases das requisições e gerenciar como serão realizadas as coletas feitas pela aplicação de coleta ([coletor-nxc](//)). Construída utilizando Python com design pattern [builder](/647db3695bbf43e1a066f8af73141dc7?pvs=25), 
 banco de dados não-relacional [MongoDB](/https://www.mongodb.com/docs//) e mensageria utilizando Apache [Kafka](https://kafka.apache.org/documentation/).
 
 
