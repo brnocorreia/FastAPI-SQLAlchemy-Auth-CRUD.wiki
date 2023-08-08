@@ -7,7 +7,7 @@ banco de dados não-relacional [MongoDB](/https://www.mongodb.com/docs//) e mens
 ## Estrutura da aplicação
 
 - 📁 src
-  - 📁 [builder](/https://github.com/brnocorreia/FastAPI-SQLAlchemy-Auth-CRUD/wiki/Builder/)
+  - 📁 [builder](/https://github.com/brnocorreia/FastAPI-SQLAlchemy-Auth-CRUD/wiki/Builder)
   - 📁 [calendar](//)
   - 📁 [collects](//)
   - 📁 [kafka_con](//)
