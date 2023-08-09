@@ -19,6 +19,11 @@ banco de dados não-relacional [MongoDB](https://www.mongodb.com/docs) e mensage
   - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="15" widht="15" /> [writer.py](//)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="15" widht="15" /> [main.py](/brnocorreia/FastAPI-SQLAlchemy-Auth-CRUD/wiki/main)
           
+## Contribuidore/Responsáveis
+- Lucas Ramos
+- Breno Dantas
+- João Marcelo
+- Bruno Correia
 
     
 
