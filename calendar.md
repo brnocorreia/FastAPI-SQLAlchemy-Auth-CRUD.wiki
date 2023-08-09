@@ -4,6 +4,8 @@ As funções do Calendar tem como papel principal gerenciar se as datas inputada
 
 **Usos: Regulator**
 
+Exemplo de função na classe:
+
 ```
 class Calendario:
 
