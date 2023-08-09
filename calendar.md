@@ -4,7 +4,7 @@ As funções do Calendar tem como papel principal gerenciar se as datas inputada
 
 **Usos: Regulator**
 
-´´´
+```
 class Calendario:
 
     def checkarHora(self, horaEscolhida: int = 6):
@@ -20,4 +20,4 @@ class Calendario:
             return True
         else:
             return False
-´´´
+```
