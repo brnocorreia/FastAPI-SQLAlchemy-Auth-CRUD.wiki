@@ -1,1 +1,0 @@
-Todos direitos reservados a Nexxo Inteligência Empresarial LTDA
